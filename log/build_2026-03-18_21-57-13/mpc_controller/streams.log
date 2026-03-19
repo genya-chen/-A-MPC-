@@ -1,0 +1,26 @@
+[0.449s] Invoking command in '/home/chen/mpc_robot_wsl/src/mpc_controller': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpc_controller build --build-base /home/chen/mpc_robot_wsl/build/mpc_controller/build install --record /home/chen/mpc_robot_wsl/build/mpc_controller/install.log --single-version-externally-managed install_data
+[0.562s] running egg_info
+[0.562s] writing ../../build/mpc_controller/mpc_controller.egg-info/PKG-INFO
+[0.562s] writing dependency_links to ../../build/mpc_controller/mpc_controller.egg-info/dependency_links.txt
+[0.562s] writing entry points to ../../build/mpc_controller/mpc_controller.egg-info/entry_points.txt
+[0.563s] writing requirements to ../../build/mpc_controller/mpc_controller.egg-info/requires.txt
+[0.563s] writing top-level names to ../../build/mpc_controller/mpc_controller.egg-info/top_level.txt
+[0.563s] reading manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+[0.564s] writing manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+[0.564s] running build
+[0.564s] running build_py
+[0.564s] copying mpc_controller/error_recorder_node.py -> /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+[0.564s] running install
+[0.565s] running install_lib
+[0.565s] copying /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller/error_recorder_node.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+[0.565s] byte-compiling /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller/error_recorder_node.py to error_recorder_node.cpython-310.pyc
+[0.567s] running install_data
+[0.567s] running install_egg_info
+[0.568s] removing '/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller-0.0.1-py3.10.egg-info' (and everything under it)
+[0.568s] Copying ../../build/mpc_controller/mpc_controller.egg-info to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller-0.0.1-py3.10.egg-info
+[0.569s] running install_scripts
+[0.581s] Installing error_recorder_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.581s] Installing mpc_controller_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.581s] Installing trajectory_plot_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.581s] writing list of installed files to '/home/chen/mpc_robot_wsl/build/mpc_controller/install.log'
+[0.595s] Invoked command in '/home/chen/mpc_robot_wsl/src/mpc_controller' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpc_controller build --build-base /home/chen/mpc_robot_wsl/build/mpc_controller/build install --record /home/chen/mpc_robot_wsl/build/mpc_controller/install.log --single-version-externally-managed install_data

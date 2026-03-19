@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing mpc_controller.egg-info/PKG-INFO
+writing dependency_links to mpc_controller.egg-info/dependency_links.txt
+writing entry points to mpc_controller.egg-info/entry_points.txt
+writing requirements to mpc_controller.egg-info/requires.txt
+writing top-level names to mpc_controller.egg-info/top_level.txt
+reading manifest file 'mpc_controller.egg-info/SOURCES.txt'
+writing manifest file 'mpc_controller.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc-controller.egg-link (link to .)
+Installing mpc_controller_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+
+Installed /home/chen/mpc_robot_wsl/build/mpc_controller
+running symlink_data

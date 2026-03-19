@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/mpc_controller/mpc_controller.egg-info/PKG-INFO
+../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt
+../../build/mpc_controller/mpc_controller.egg-info/dependency_links.txt
+../../build/mpc_controller/mpc_controller.egg-info/entry_points.txt
+../../build/mpc_controller/mpc_controller.egg-info/requires.txt
+../../build/mpc_controller/mpc_controller.egg-info/top_level.txt
+../../build/mpc_controller/mpc_controller.egg-info/zip-safe
+launch/mpc_controller.launch.py
+mpc_controller/__init__.py
+mpc_controller/error_recorder_node.py
+mpc_controller/mpc_controller_node.py
+mpc_controller/mpc_solver.py
+mpc_controller/trajectory_plot_node.py
+resource/mpc_controller

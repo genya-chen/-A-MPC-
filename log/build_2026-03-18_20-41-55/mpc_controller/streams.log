@@ -1,0 +1,29 @@
+[0.283s] Invoking command in '/home/chen/mpc_robot_wsl/src/mpc_controller': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpc_controller build --build-base /home/chen/mpc_robot_wsl/build/mpc_controller/build install --record /home/chen/mpc_robot_wsl/build/mpc_controller/install.log --single-version-externally-managed install_data
+[0.386s] running egg_info
+[0.387s] writing ../../build/mpc_controller/mpc_controller.egg-info/PKG-INFO
+[0.387s] writing dependency_links to ../../build/mpc_controller/mpc_controller.egg-info/dependency_links.txt
+[0.387s] writing entry points to ../../build/mpc_controller/mpc_controller.egg-info/entry_points.txt
+[0.387s] writing requirements to ../../build/mpc_controller/mpc_controller.egg-info/requires.txt
+[0.387s] writing top-level names to ../../build/mpc_controller/mpc_controller.egg-info/top_level.txt
+[0.388s] reading manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+[0.388s] writing manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+[0.388s] running build
+[0.388s] running build_py
+[0.389s] copying mpc_controller/mpc_controller_node.py -> /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+[0.389s] copying mpc_controller/error_recorder_node.py -> /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+[0.389s] running install
+[0.389s] running install_lib
+[0.389s] copying /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller/mpc_controller_node.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+[0.390s] copying /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller/error_recorder_node.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+[0.390s] byte-compiling /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller/mpc_controller_node.py to mpc_controller_node.cpython-310.pyc
+[0.391s] byte-compiling /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller/error_recorder_node.py to error_recorder_node.cpython-310.pyc
+[0.393s] running install_data
+[0.393s] running install_egg_info
+[0.394s] removing '/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller-0.0.1-py3.10.egg-info' (and everything under it)
+[0.394s] Copying ../../build/mpc_controller/mpc_controller.egg-info to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller-0.0.1-py3.10.egg-info
+[0.394s] running install_scripts
+[0.405s] Installing error_recorder_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.405s] Installing mpc_controller_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.405s] Installing trajectory_plot_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.406s] writing list of installed files to '/home/chen/mpc_robot_wsl/build/mpc_controller/install.log'
+[0.417s] Invoked command in '/home/chen/mpc_robot_wsl/src/mpc_controller' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpc_controller build --build-base /home/chen/mpc_robot_wsl/build/mpc_controller/build install --record /home/chen/mpc_robot_wsl/build/mpc_controller/install.log --single-version-externally-managed install_data

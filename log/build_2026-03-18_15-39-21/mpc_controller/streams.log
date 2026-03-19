@@ -1,0 +1,26 @@
+[0.686s] Invoking command in '/home/chen/mpc_robot_wsl/build/mpc_controller': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build --no-deps symlink_data
+[0.803s] running develop
+[0.869s] running egg_info
+[0.869s] creating mpc_controller.egg-info
+[0.869s] writing mpc_controller.egg-info/PKG-INFO
+[0.871s] writing dependency_links to mpc_controller.egg-info/dependency_links.txt
+[0.872s] writing entry points to mpc_controller.egg-info/entry_points.txt
+[0.872s] writing requirements to mpc_controller.egg-info/requires.txt
+[0.872s] writing top-level names to mpc_controller.egg-info/top_level.txt
+[0.872s] writing manifest file 'mpc_controller.egg-info/SOURCES.txt'
+[0.873s] reading manifest file 'mpc_controller.egg-info/SOURCES.txt'
+[0.874s] writing manifest file 'mpc_controller.egg-info/SOURCES.txt'
+[0.874s] running build_ext
+[0.874s] Creating /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc-controller.egg-link (link to .)
+[0.874s] Installing mpc_controller_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.874s] 
+[0.874s] Installed /home/chen/mpc_robot_wsl/build/mpc_controller
+[0.874s] running symlink_data
+[0.874s] creating /home/chen/mpc_robot_wsl/install/mpc_controller/share/ament_index
+[0.874s] creating /home/chen/mpc_robot_wsl/install/mpc_controller/share/ament_index/resource_index
+[0.874s] creating /home/chen/mpc_robot_wsl/install/mpc_controller/share/ament_index/resource_index/packages
+[0.874s] symbolically linking /home/chen/mpc_robot_wsl/build/mpc_controller/resource/mpc_controller -> /home/chen/mpc_robot_wsl/install/mpc_controller/share/ament_index/resource_index/packages
+[0.874s] symbolically linking /home/chen/mpc_robot_wsl/build/mpc_controller/package.xml -> /home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller
+[0.874s] creating /home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/launch
+[0.874s] symbolically linking /home/chen/mpc_robot_wsl/build/mpc_controller/launch/mpc_controller.launch.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/launch
+[0.890s] Invoked command in '/home/chen/mpc_robot_wsl/build/mpc_controller' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build --no-deps symlink_data

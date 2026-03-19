@@ -1,0 +1,3 @@
+[console_scripts]
+heading_aligner_node = heading_aligner.heading_aligner_node:main
+

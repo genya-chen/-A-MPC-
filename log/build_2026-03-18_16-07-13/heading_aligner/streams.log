@@ -1,0 +1,17 @@
+[0.568s] Invoking command in '/home/chen/mpc_robot_wsl/build/heading_aligner': PYTHONPATH=/home/chen/mpc_robot_wsl/build/heading_aligner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/heading_aligner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/heading_aligner/build --no-deps symlink_data
+[0.685s] running develop
+[0.753s] running egg_info
+[0.754s] writing heading_aligner.egg-info/PKG-INFO
+[0.754s] writing dependency_links to heading_aligner.egg-info/dependency_links.txt
+[0.754s] writing entry points to heading_aligner.egg-info/entry_points.txt
+[0.754s] writing requirements to heading_aligner.egg-info/requires.txt
+[0.754s] writing top-level names to heading_aligner.egg-info/top_level.txt
+[0.754s] reading manifest file 'heading_aligner.egg-info/SOURCES.txt'
+[0.754s] writing manifest file 'heading_aligner.egg-info/SOURCES.txt'
+[0.755s] running build_ext
+[0.755s] Creating /home/chen/mpc_robot_wsl/install/heading_aligner/lib/python3.10/site-packages/heading-aligner.egg-link (link to .)
+[0.756s] Installing heading_aligner_node script to /home/chen/mpc_robot_wsl/install/heading_aligner/lib/heading_aligner
+[0.756s] 
+[0.756s] Installed /home/chen/mpc_robot_wsl/build/heading_aligner
+[0.756s] running symlink_data
+[0.774s] Invoked command in '/home/chen/mpc_robot_wsl/build/heading_aligner' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/heading_aligner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/heading_aligner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/heading_aligner/build --no-deps symlink_data

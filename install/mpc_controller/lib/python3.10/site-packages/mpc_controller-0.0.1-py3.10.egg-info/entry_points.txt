@@ -1,0 +1,5 @@
+[console_scripts]
+error_recorder_node = mpc_controller.error_recorder_node:main
+mpc_controller_node = mpc_controller.mpc_controller_node:main
+trajectory_plot_node = mpc_controller.trajectory_plot_node:main
+

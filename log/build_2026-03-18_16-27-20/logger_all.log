@@ -1,0 +1,365 @@
+[0.197s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.197s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7bbc6d745510>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7bbc6d744f70>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7bbc6d744f70>>)
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.286s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.286s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/chen/mpc_robot_wsl'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.286s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.310s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extensions ['ignore', 'ignore_ament_install']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extension 'ignore'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extension 'ignore_ament_install'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extensions ['colcon_pkg']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extension 'colcon_pkg'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extensions ['colcon_meta']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extension 'colcon_meta'
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extensions ['ros']
+[0.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/heading_aligner) by extension 'ros'
+[0.312s] DEBUG:colcon.colcon_core.package_identification:Package 'src/heading_aligner' with type 'ros.ament_python' and name 'heading_aligner'
+[0.312s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extension 'ignore'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extension 'ignore_ament_install'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extensions ['colcon_pkg']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extension 'colcon_pkg'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extensions ['colcon_meta']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extension 'colcon_meta'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extensions ['ros']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/mpc_controller) by extension 'ros'
+[0.313s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mpc_controller' with type 'ros.ament_python' and name 'mpc_controller'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extension 'ignore'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extension 'ignore_ament_install'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extensions ['colcon_pkg']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extension 'colcon_pkg'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extensions ['colcon_meta']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extension 'colcon_meta'
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extensions ['ros']
+[0.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/path_planner) by extension 'ros'
+[0.314s] DEBUG:colcon.colcon_core.package_identification:Package 'src/path_planner' with type 'ros.ament_python' and name 'path_planner'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.314s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ignore'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ignore_ament_install'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['colcon_pkg']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'colcon_pkg'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['colcon_meta']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'colcon_meta'
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['ros']
+[0.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ros'
+[0.315s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_gazebo' with type 'ros.ament_cmake' and name 'robot_gazebo'
+[0.315s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.315s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.315s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.315s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.315s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.326s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/chen/mpc_robot_wsl/install
+[0.327s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 324 installed packages in /opt/ros/humble
+[0.328s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'cmake_target' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'cmake_clean_first' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'cmake_force_configure' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'ament_cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'heading_aligner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.348s] DEBUG:colcon.colcon_core.verb:Building package 'heading_aligner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chen/mpc_robot_wsl/build/heading_aligner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chen/mpc_robot_wsl/install/heading_aligner', 'merge_install': False, 'path': '/home/chen/mpc_robot_wsl/src/heading_aligner', 'symlink_install': True, 'test_result_base': None}
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'cmake_target' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'mpc_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.348s] DEBUG:colcon.colcon_core.verb:Building package 'mpc_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chen/mpc_robot_wsl/build/mpc_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chen/mpc_robot_wsl/install/mpc_controller', 'merge_install': False, 'path': '/home/chen/mpc_robot_wsl/src/mpc_controller', 'symlink_install': True, 'test_result_base': None}
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_target' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.348s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.348s] DEBUG:colcon.colcon_core.verb:Building package 'path_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chen/mpc_robot_wsl/build/path_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chen/mpc_robot_wsl/install/path_planner', 'merge_install': False, 'path': '/home/chen/mpc_robot_wsl/src/path_planner', 'symlink_install': True, 'test_result_base': None}
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.349s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chen/mpc_robot_wsl/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chen/mpc_robot_wsl/install/robot_description', 'merge_install': False, 'path': '/home/chen/mpc_robot_wsl/src/robot_description', 'symlink_install': True, 'test_result_base': None}
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.349s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.349s] DEBUG:colcon.colcon_core.verb:Building package 'robot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/chen/mpc_robot_wsl/build/robot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/chen/mpc_robot_wsl/install/robot_gazebo', 'merge_install': False, 'path': '/home/chen/mpc_robot_wsl/src/robot_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.349s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.350s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.350s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/chen/mpc_robot_wsl/src/robot_description' with build type 'ament_cmake'
+[0.350s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/chen/mpc_robot_wsl/src/robot_description'
+[0.352s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.352s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.352s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.354s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/chen/mpc_robot_wsl/src/heading_aligner' with build type 'ament_python'
+[0.354s] Level 1:colcon.colcon_core.shell:create_environment_hook('heading_aligner', 'ament_prefix_path')
+[0.354s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/hook/ament_prefix_path.ps1'
+[0.354s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/hook/ament_prefix_path.dsv'
+[0.355s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/hook/ament_prefix_path.sh'
+[0.355s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.355s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.357s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/chen/mpc_robot_wsl/src/mpc_controller' with build type 'ament_python'
+[0.357s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_controller', 'ament_prefix_path')
+[0.357s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/hook/ament_prefix_path.ps1'
+[0.358s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/hook/ament_prefix_path.dsv'
+[0.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/hook/ament_prefix_path.sh'
+[0.358s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.358s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.360s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/chen/mpc_robot_wsl/src/path_planner' with build type 'ament_python'
+[0.360s] Level 1:colcon.colcon_core.shell:create_environment_hook('path_planner', 'ament_prefix_path')
+[0.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/hook/ament_prefix_path.ps1'
+[0.361s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/hook/ament_prefix_path.dsv'
+[0.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/hook/ament_prefix_path.sh'
+[0.361s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.361s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.367s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chen/mpc_robot_wsl/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_description -- -j32 -l32
+[0.493s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/chen/mpc_robot_wsl/src/heading_aligner'
+[0.493s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.493s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.637s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/chen/mpc_robot_wsl/src/mpc_controller'
+[0.637s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.637s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.768s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/chen/mpc_robot_wsl/src/path_planner'
+[0.768s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.769s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.771s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chen/mpc_robot_wsl/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_description -- -j32 -l32
+[0.777s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chen/mpc_robot_wsl/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_description
+[0.792s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[0.792s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chen/mpc_robot_wsl/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_description
+[0.794s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description' for CMake module files
+[0.794s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description' for CMake config files
+[0.794s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[0.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[0.795s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[0.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[0.795s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/bin'
+[0.795s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/lib/pkgconfig/robot_description.pc'
+[0.796s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/lib/python3.10/site-packages'
+[0.796s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/bin'
+[0.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.ps1'
+[0.797s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.dsv'
+[0.797s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.sh'
+[0.797s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.bash'
+[0.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.zsh'
+[0.798s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chen/mpc_robot_wsl/install/robot_description/share/colcon-core/packages/robot_description)
+[0.798s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[0.798s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description' for CMake module files
+[0.799s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description' for CMake config files
+[0.799s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[0.800s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/bin'
+[0.800s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/lib/pkgconfig/robot_description.pc'
+[0.800s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/lib/python3.10/site-packages'
+[0.800s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_description/bin'
+[0.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.ps1'
+[0.801s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.dsv'
+[0.801s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.sh'
+[0.801s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.bash'
+[0.801s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_description/share/robot_description/package.zsh'
+[0.802s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chen/mpc_robot_wsl/install/robot_description/share/colcon-core/packages/robot_description)
+[0.802s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/chen/mpc_robot_wsl/src/robot_gazebo' with build type 'ament_cmake'
+[0.802s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/chen/mpc_robot_wsl/src/robot_gazebo'
+[0.802s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.803s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.869s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chen/mpc_robot_wsl/build/robot_gazebo': CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description:/home/chen/mpc_robot_wsl/install/robot_gazebo:/home/chen/mpc_robot_wsl/install/path_planner:/home/chen/mpc_robot_wsl/install/mpc_controller:/home/chen/mpc_robot_wsl/install/heading_aligner:/opt/ros/humble /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_gazebo -- -j32 -l32
+[0.894s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chen/mpc_robot_wsl/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description:/home/chen/mpc_robot_wsl/install/robot_gazebo:/home/chen/mpc_robot_wsl/install/path_planner:/home/chen/mpc_robot_wsl/install/mpc_controller:/home/chen/mpc_robot_wsl/install/heading_aligner:/opt/ros/humble /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_gazebo -- -j32 -l32
+[0.895s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chen/mpc_robot_wsl/build/robot_gazebo': CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description:/home/chen/mpc_robot_wsl/install/robot_gazebo:/home/chen/mpc_robot_wsl/install/path_planner:/home/chen/mpc_robot_wsl/install/mpc_controller:/home/chen/mpc_robot_wsl/install/heading_aligner:/opt/ros/humble /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_gazebo
+[0.912s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_gazebo)
+[0.912s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo' for CMake module files
+[0.912s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chen/mpc_robot_wsl/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description:/home/chen/mpc_robot_wsl/install/robot_gazebo:/home/chen/mpc_robot_wsl/install/path_planner:/home/chen/mpc_robot_wsl/install/mpc_controller:/home/chen/mpc_robot_wsl/install/heading_aligner:/opt/ros/humble /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_gazebo
+[0.913s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo' for CMake config files
+[0.913s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_gazebo', 'cmake_prefix_path')
+[0.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.ps1'
+[0.913s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.dsv'
+[0.914s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.sh'
+[0.914s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/bin'
+[0.914s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/lib/pkgconfig/robot_gazebo.pc'
+[0.914s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/lib/python3.10/site-packages'
+[0.914s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/bin'
+[0.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.ps1'
+[0.916s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.dsv'
+[0.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.sh'
+[0.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.bash'
+[0.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.zsh'
+[0.917s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chen/mpc_robot_wsl/install/robot_gazebo/share/colcon-core/packages/robot_gazebo)
+[0.917s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_gazebo)
+[0.917s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo' for CMake module files
+[0.918s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo' for CMake config files
+[0.918s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_gazebo', 'cmake_prefix_path')
+[0.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.ps1'
+[0.919s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.dsv'
+[0.919s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.sh'
+[0.919s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/bin'
+[0.919s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/lib/pkgconfig/robot_gazebo.pc'
+[0.920s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/lib/python3.10/site-packages'
+[0.920s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/robot_gazebo/bin'
+[0.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.ps1'
+[0.921s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.dsv'
+[0.921s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.sh'
+[0.921s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.bash'
+[0.922s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.zsh'
+[0.922s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chen/mpc_robot_wsl/install/robot_gazebo/share/colcon-core/packages/robot_gazebo)
+[1.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chen/mpc_robot_wsl/build/heading_aligner': PYTHONPATH=/home/chen/mpc_robot_wsl/build/heading_aligner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/heading_aligner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/heading_aligner/build --no-deps symlink_data
+[1.002s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chen/mpc_robot_wsl/build/path_planner': PYTHONPATH=/home/chen/mpc_robot_wsl/build/path_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/path_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/path_planner/build --no-deps symlink_data
+[1.002s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/chen/mpc_robot_wsl/build/mpc_controller': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build --no-deps symlink_data
+[1.230s] Level 1:colcon.colcon_core.shell:create_environment_hook('heading_aligner', 'pythonpath_develop')
+[1.230s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/build/heading_aligner/share/heading_aligner/hook/pythonpath_develop.ps1'
+[1.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chen/mpc_robot_wsl/build/heading_aligner' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/heading_aligner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/heading_aligner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/heading_aligner/build --no-deps symlink_data
+[1.231s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/build/heading_aligner/share/heading_aligner/hook/pythonpath_develop.dsv'
+[1.232s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/build/heading_aligner/share/heading_aligner/hook/pythonpath_develop.sh'
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/heading_aligner' for CMake module files
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/heading_aligner' for CMake config files
+[1.232s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/heading_aligner/lib'
+[1.233s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/heading_aligner/bin'
+[1.233s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/heading_aligner/lib/pkgconfig/heading_aligner.pc'
+[1.233s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/heading_aligner/lib/python3.10/site-packages'
+[1.233s] Level 1:colcon.colcon_core.shell:create_environment_hook('heading_aligner', 'pythonpath')
+[1.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/hook/pythonpath.ps1'
+[1.233s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/hook/pythonpath.dsv'
+[1.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/hook/pythonpath.sh'
+[1.234s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/heading_aligner/bin'
+[1.234s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(heading_aligner)
+[1.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/package.ps1'
+[1.234s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/package.dsv'
+[1.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/package.sh'
+[1.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/package.bash'
+[1.235s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/heading_aligner/share/heading_aligner/package.zsh'
+[1.235s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chen/mpc_robot_wsl/install/heading_aligner/share/colcon-core/packages/heading_aligner)
+[1.237s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_controller', 'pythonpath_develop')
+[1.237s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/build/mpc_controller/share/mpc_controller/hook/pythonpath_develop.ps1'
+[1.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/build/mpc_controller/share/mpc_controller/hook/pythonpath_develop.dsv'
+[1.238s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chen/mpc_robot_wsl/build/mpc_controller' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build --no-deps symlink_data
+[1.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/build/mpc_controller/share/mpc_controller/hook/pythonpath_develop.sh'
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/mpc_controller' for CMake module files
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/mpc_controller' for CMake config files
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/mpc_controller/lib'
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/mpc_controller/bin'
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/mpc_controller/lib/pkgconfig/mpc_controller.pc'
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages'
+[1.239s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_controller', 'pythonpath')
+[1.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/hook/pythonpath.ps1'
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/hook/pythonpath.dsv'
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/hook/pythonpath.sh'
+[1.240s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/mpc_controller/bin'
+[1.240s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mpc_controller)
+[1.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/package.ps1'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/package.dsv'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/package.sh'
+[1.242s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/package.bash'
+[1.242s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/package.zsh'
+[1.242s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chen/mpc_robot_wsl/install/mpc_controller/share/colcon-core/packages/mpc_controller)
+[1.243s] Level 1:colcon.colcon_core.shell:create_environment_hook('path_planner', 'pythonpath_develop')
+[1.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/build/path_planner/share/path_planner/hook/pythonpath_develop.ps1'
+[1.244s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/chen/mpc_robot_wsl/build/path_planner' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/path_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/path_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/path_planner/build --no-deps symlink_data
+[1.244s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/build/path_planner/share/path_planner/hook/pythonpath_develop.dsv'
+[1.244s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/build/path_planner/share/path_planner/hook/pythonpath_develop.sh'
+[1.244s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/path_planner' for CMake module files
+[1.244s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/path_planner' for CMake config files
+[1.245s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/path_planner/lib'
+[1.245s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/path_planner/bin'
+[1.245s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/path_planner/lib/pkgconfig/path_planner.pc'
+[1.245s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/path_planner/lib/python3.10/site-packages'
+[1.245s] Level 1:colcon.colcon_core.shell:create_environment_hook('path_planner', 'pythonpath')
+[1.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/hook/pythonpath.ps1'
+[1.245s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/hook/pythonpath.dsv'
+[1.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/hook/pythonpath.sh'
+[1.246s] Level 1:colcon.colcon_core.environment:checking '/home/chen/mpc_robot_wsl/install/path_planner/bin'
+[1.246s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(path_planner)
+[1.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/package.ps1'
+[1.246s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/package.dsv'
+[1.247s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/package.sh'
+[1.247s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/package.bash'
+[1.247s] INFO:colcon.colcon_core.shell:Creating package script '/home/chen/mpc_robot_wsl/install/path_planner/share/path_planner/package.zsh'
+[1.247s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/chen/mpc_robot_wsl/install/path_planner/share/colcon-core/packages/path_planner)
+[1.247s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.248s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.248s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.248s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.317s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.317s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.317s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.317s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.318s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[1.318s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.319s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chen/mpc_robot_wsl/install/local_setup.ps1'
+[1.319s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/chen/mpc_robot_wsl/install/_local_setup_util_ps1.py'
+[1.320s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chen/mpc_robot_wsl/install/setup.ps1'
+[1.321s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chen/mpc_robot_wsl/install/local_setup.sh'
+[1.321s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/chen/mpc_robot_wsl/install/_local_setup_util_sh.py'
+[1.321s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chen/mpc_robot_wsl/install/setup.sh'
+[1.322s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chen/mpc_robot_wsl/install/local_setup.bash'
+[1.322s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chen/mpc_robot_wsl/install/setup.bash'
+[1.323s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/chen/mpc_robot_wsl/install/local_setup.zsh'
+[1.323s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/chen/mpc_robot_wsl/install/setup.zsh'

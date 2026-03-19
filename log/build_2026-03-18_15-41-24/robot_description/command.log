@@ -1,0 +1,4 @@
+Invoking command in '/home/chen/mpc_robot_wsl/build/robot_description': /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_description -- -j32 -l32
+Invoked command in '/home/chen/mpc_robot_wsl/build/robot_description' returned '0': /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_description -- -j32 -l32
+Invoking command in '/home/chen/mpc_robot_wsl/build/robot_description': /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_description
+Invoked command in '/home/chen/mpc_robot_wsl/build/robot_description' returned '0': /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_description

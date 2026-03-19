@@ -1,0 +1,40 @@
+[0.281s] Invoking command in '/home/chen/mpc_robot_wsl/build/mpc_controller': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build
+[0.392s] running develop
+[0.456s] Removing /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc-controller.egg-link (link to .)
+[0.470s] Invoked command in '/home/chen/mpc_robot_wsl/build/mpc_controller' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build
+[0.471s] Invoking command in '/home/chen/mpc_robot_wsl/src/mpc_controller': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpc_controller build --build-base /home/chen/mpc_robot_wsl/build/mpc_controller/build install --record /home/chen/mpc_robot_wsl/build/mpc_controller/install.log --single-version-externally-managed install_data --force
+[0.577s] running egg_info
+[0.578s] writing ../../build/mpc_controller/mpc_controller.egg-info/PKG-INFO
+[0.578s] writing dependency_links to ../../build/mpc_controller/mpc_controller.egg-info/dependency_links.txt
+[0.578s] writing entry points to ../../build/mpc_controller/mpc_controller.egg-info/entry_points.txt
+[0.578s] writing requirements to ../../build/mpc_controller/mpc_controller.egg-info/requires.txt
+[0.578s] writing top-level names to ../../build/mpc_controller/mpc_controller.egg-info/top_level.txt
+[0.579s] reading manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+[0.579s] writing manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+[0.579s] running build
+[0.579s] running build_py
+[0.579s] creating /home/chen/mpc_robot_wsl/build/mpc_controller/build
+[0.579s] creating /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib
+[0.580s] creating /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+[0.580s] copying mpc_controller/mpc_solver.py -> /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+[0.580s] copying mpc_controller/__init__.py -> /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+[0.580s] copying mpc_controller/mpc_controller_node.py -> /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+[0.580s] running install
+[0.580s] running install_lib
+[0.580s] creating /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+[0.581s] copying /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller/mpc_solver.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+[0.581s] copying /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller/__init__.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+[0.581s] copying /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller/mpc_controller_node.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+[0.581s] byte-compiling /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller/mpc_solver.py to mpc_solver.cpython-310.pyc
+[0.582s] byte-compiling /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller/__init__.py to __init__.cpython-310.pyc
+[0.582s] byte-compiling /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller/mpc_controller_node.py to mpc_controller_node.cpython-310.pyc
+[0.583s] running install_data
+[0.583s] copying resource/mpc_controller -> /home/chen/mpc_robot_wsl/install/mpc_controller/share/ament_index/resource_index/packages
+[0.583s] copying package.xml -> /home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller
+[0.583s] copying launch/mpc_controller.launch.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/share/mpc_controller/launch
+[0.583s] running install_egg_info
+[0.584s] Copying ../../build/mpc_controller/mpc_controller.egg-info to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller-0.0.1-py3.10.egg-info
+[0.585s] running install_scripts
+[0.596s] Installing mpc_controller_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.596s] writing list of installed files to '/home/chen/mpc_robot_wsl/build/mpc_controller/install.log'
+[0.608s] Invoked command in '/home/chen/mpc_robot_wsl/src/mpc_controller' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mpc_controller build --build-base /home/chen/mpc_robot_wsl/build/mpc_controller/build install --record /home/chen/mpc_robot_wsl/build/mpc_controller/install.log --single-version-externally-managed install_data --force

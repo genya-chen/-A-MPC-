@@ -1,0 +1,1 @@
+/home/chen/mpc_robot_wsl/build/robot_description/ament_cmake_environment_hooks/local_setup.sh

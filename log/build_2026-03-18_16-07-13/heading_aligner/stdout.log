@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing heading_aligner.egg-info/PKG-INFO
+writing dependency_links to heading_aligner.egg-info/dependency_links.txt
+writing entry points to heading_aligner.egg-info/entry_points.txt
+writing requirements to heading_aligner.egg-info/requires.txt
+writing top-level names to heading_aligner.egg-info/top_level.txt
+reading manifest file 'heading_aligner.egg-info/SOURCES.txt'
+writing manifest file 'heading_aligner.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/chen/mpc_robot_wsl/install/heading_aligner/lib/python3.10/site-packages/heading-aligner.egg-link (link to .)
+Installing heading_aligner_node script to /home/chen/mpc_robot_wsl/install/heading_aligner/lib/heading_aligner
+
+Installed /home/chen/mpc_robot_wsl/build/heading_aligner
+running symlink_data

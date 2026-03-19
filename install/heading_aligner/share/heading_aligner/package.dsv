@@ -1,0 +1,9 @@
+source;share/heading_aligner/hook/pythonpath.ps1
+source;share/heading_aligner/hook/pythonpath.dsv
+source;share/heading_aligner/hook/pythonpath.sh
+source;share/heading_aligner/hook/ament_prefix_path.ps1
+source;share/heading_aligner/hook/ament_prefix_path.dsv
+source;share/heading_aligner/hook/ament_prefix_path.sh
+source;../../build/heading_aligner/share/heading_aligner/hook/pythonpath_develop.ps1
+source;../../build/heading_aligner/share/heading_aligner/hook/pythonpath_develop.dsv
+source;../../build/heading_aligner/share/heading_aligner/hook/pythonpath_develop.sh

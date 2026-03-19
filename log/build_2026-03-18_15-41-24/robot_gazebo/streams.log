@@ -1,0 +1,24 @@
+[0.067s] Invoking command in '/home/chen/mpc_robot_wsl/build/robot_gazebo': AMENT_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_gazebo -- -j32 -l32
+[0.087s] Invoked command in '/home/chen/mpc_robot_wsl/build/robot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description /usr/bin/cmake --build /home/chen/mpc_robot_wsl/build/robot_gazebo -- -j32 -l32
+[0.088s] Invoking command in '/home/chen/mpc_robot_wsl/build/robot_gazebo': AMENT_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_gazebo
+[0.092s] -- Install configuration: ""
+[0.093s] -- Execute custom install script
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/launch/gazebo.launch.py
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/launch/simulation.launch.py
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/worlds/mpc_world.world
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/ament_index/resource_index/package_run_dependencies/robot_gazebo
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/ament_index/resource_index/parent_prefix_path/robot_gazebo
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.sh
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.dsv
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/environment/path.sh
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/environment/path.dsv
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/local_setup.bash
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/local_setup.sh
+[0.093s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/local_setup.zsh
+[0.094s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/local_setup.dsv
+[0.094s] -- Symlinking: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.dsv
+[0.101s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/ament_index/resource_index/packages/robot_gazebo
+[0.101s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig.cmake
+[0.101s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig-version.cmake
+[0.101s] -- Up-to-date symlink: /home/chen/mpc_robot_wsl/install/robot_gazebo/share/robot_gazebo/package.xml
+[0.102s] Invoked command in '/home/chen/mpc_robot_wsl/build/robot_gazebo' returned '0': AMENT_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description CMAKE_PREFIX_PATH=/home/chen/mpc_robot_wsl/install/robot_description /usr/bin/cmake --install /home/chen/mpc_robot_wsl/build/robot_gazebo

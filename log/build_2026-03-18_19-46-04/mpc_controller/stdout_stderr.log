@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/mpc_controller/mpc_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/mpc_controller/mpc_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/mpc_controller/mpc_controller.egg-info/entry_points.txt
+writing requirements to ../../build/mpc_controller/mpc_controller.egg-info/requires.txt
+writing top-level names to ../../build/mpc_controller/mpc_controller.egg-info/top_level.txt
+reading manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/mpc_controller/mpc_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+copying mpc_controller/trajectory_plot_node.py -> /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller
+running install
+running install_lib
+copying /home/chen/mpc_robot_wsl/build/mpc_controller/build/lib/mpc_controller/trajectory_plot_node.py -> /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller
+byte-compiling /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller/trajectory_plot_node.py to trajectory_plot_node.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller-0.0.1-py3.10.egg-info' (and everything under it)
+Copying ../../build/mpc_controller/mpc_controller.egg-info to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc_controller-0.0.1-py3.10.egg-info
+running install_scripts
+Installing mpc_controller_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+Installing trajectory_plot_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+writing list of installed files to '/home/chen/mpc_robot_wsl/build/mpc_controller/install.log'

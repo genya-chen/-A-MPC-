@@ -1,0 +1,17 @@
+[0.466s] Invoking command in '/home/chen/mpc_robot_wsl/build/mpc_controller': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build --no-deps symlink_data
+[0.569s] running develop
+[0.608s] running egg_info
+[0.608s] writing mpc_controller.egg-info/PKG-INFO
+[0.608s] writing dependency_links to mpc_controller.egg-info/dependency_links.txt
+[0.608s] writing entry points to mpc_controller.egg-info/entry_points.txt
+[0.609s] writing requirements to mpc_controller.egg-info/requires.txt
+[0.609s] writing top-level names to mpc_controller.egg-info/top_level.txt
+[0.609s] reading manifest file 'mpc_controller.egg-info/SOURCES.txt'
+[0.610s] writing manifest file 'mpc_controller.egg-info/SOURCES.txt'
+[0.610s] running build_ext
+[0.610s] Creating /home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages/mpc-controller.egg-link (link to .)
+[0.611s] Installing mpc_controller_node script to /home/chen/mpc_robot_wsl/install/mpc_controller/lib/mpc_controller
+[0.611s] 
+[0.611s] Installed /home/chen/mpc_robot_wsl/build/mpc_controller
+[0.611s] running symlink_data
+[0.628s] Invoked command in '/home/chen/mpc_robot_wsl/build/mpc_controller' returned '0': PYTHONPATH=/home/chen/mpc_robot_wsl/build/mpc_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chen/mpc_robot_wsl/install/mpc_controller/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/chen/mpc_robot_wsl/build/mpc_controller/build --no-deps symlink_data
